@@ -492,3 +492,40 @@ figure {
   font-family: inherit;
   font-size: 0.95rem;
 }
+
+
+/* Subpage Headers & Event Switcher Pills */
+.page-header {
+  padding: 3.5rem 0 2.75rem;
+}
+
+.event-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.pill-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  background-color: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  transition: all 0.15s ease;
+}
+
+.pill-link:hover {
+  border-color: var(--ink);
+}
+
+.pill-link.active {
+  background-color: var(--ink);
+  color: #ffffff;
+  border-color: var(--ink);
+}
