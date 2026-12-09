@@ -529,3 +529,57 @@ figure {
   color: #ffffff;
   border-color: var(--ink);
 }
+
+/* Rulebook Layout */
+.rules-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 900px;
+}
+
+.rule-card h2 {
+  text-align: left;
+  margin: 0 0 1.25rem;
+  font-size: 1.55rem;
+  letter-spacing: -0.02em;
+}
+
+.rule-card h3 {
+  text-align: left;
+  margin: 1.35rem 0 0.5rem;
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.rule-card p {
+  text-align: left;
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+}
+
+.rule-card ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--muted);
+}
+
+.rule-card li {
+  margin-bottom: 0.45rem;
+}
+
+.rule-card li strong {
+  color: var(--ink);
+}
+
+.rule-endnote {
+  margin-top: 1.5rem !important;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted) !important;
+}
+
