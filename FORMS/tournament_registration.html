@@ -1,119 +1,104 @@
 <!DOCTYPE html>
-
 <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tournament Registration | National Wiffleball Circuit</title>
+  <link rel="icon" type="image/png" href="../Pictures/NWC_logo.png">
+  <link rel="stylesheet" href="../styles/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="../index.html" class="brand-lockup">
+        <img src="../Pictures/NWC_logo.png" alt="NWC Logo" class="header-logo">
+        <span>NWC</span>
+      </a>
 
-	<head>
+      <nav class="navbar" aria-label="Main Navigation">
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Tournaments</button>
+          <div class="dropdown-content">
+            <a href="../SCHEDULES/tournaments.html">Upcoming Tournaments</a>
+            <a href="../SCHEDULES/calendar.html">Calendar</a>
+            <a href="../DIVISIONS/tournament_divisions.html">Divisions</a>
+            <a href="../SCHEDULES/directions.html">Field Directions</a>
+          </div>
+        </div>
 
-		<meta charset="UTF-8">
-		<title>National Wiffleball Circuit</title>
-		<link rel="icon" type="image/png" href="../Pictures/NWC_logo.png">
-        <link rel="stylesheet" href="../styles/styles.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Rules</button>
+          <div class="dropdown-content">
+            <a href="../RULES/houston_open_rules.html">Houston Open Rules</a>
+            <a href="../RULES/madisonville_wiffle_bash_rules.html">Madisonville Wiffle Bash Rules</a>
+          </div>
+        </div>
 
-        <nav class="navbar">
-            <a href="../index.html" class="nav-button">HOME</a>
-            
-            <div class="dropdown">
-                <button class="dropbtn">ABOUT</button>
-                <div class="dropdown-content">
-                    <a href="../ABOUT/about.html">About</a>
-                    <a href="../ABOUT/contact.html">Contact Info</a>
-                    <a href="../ABOUT/links.html">Links</a>
-                </div>
-            </div>
+        <a href="../RESULTS/standings.html" class="nav-link">Standings</a>
 
-    	
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Circuit</button>
+          <div class="dropdown-content">
+            <a href="../ABOUT/about.html">About NWC</a>
+            <a href="../Photos/photo_album">Photo Gallery</a>
+            <a href="../ABOUT/contact.html">Contact Info</a>
+            <a href="../ABOUT/links.html">Links</a>
+          </div>
+        </div>
+      </nav>
 
-            </div>
+      <a href="../FORMS/tournament_registration.html" class="cta-btn">Register</a>
+    </div>
+  </header>
 
-			<div class="dropdown">
-				<button class="dropbtn">DIVISIONS</button>
-				<div class="dropdown-content">
-					<a href="../DIVISIONS/tournament_divisions.html">Tournament Divisions</a>
-				</div>
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Forms</p>
+        <h1>Tournament Registration</h1>
+        <p class="hero-sub">Sign your squad up for upcoming NWC tournaments and review event details.</p>
+      </div>
+    </section>
 
-			</div>
-
-
-			<div class="dropdown">
-				<button class="dropbtn">SCHEDULES</button>
-				<div class="dropdown-content">
-					<a href="../SCHEDULES/calendar.html">Calendar</a>
-					<a href="../SCHEDULES/tournaments.html">Tournaments</a>
-					<a href="../SCHEDULES/directions.html">Directions</a>
-				</div>
-			</div>
-
-
-			<div class="dropdown">
-				<button class="dropbtn">RESULTS</button>
-				<div class="dropdown-content">
-					<a href="../RESULTS/standings.html">Standings</a>
-				</div>
-			</div>
-
-
-			<div class="dropdown">
-				<button class="dropbtn">FORMS</button>
-				<div class="dropdown-content">
-					<a href="../FORMS/tournament_registration.html">Tournament Registration</a>
-				</div>
-			</div>
-
-
-			<div class="dropdown">
-				<button class="dropbtn">RULES</button>
-				<div class="dropdown-content">
-					<a href="../RULES/houston_open_rules.html">Houston Open Rules</a>
-					<a href="../RULES/madisonville_wiffle_bash_rules.html">Madisonville Wiffle Bash Rules</a>
-				</div>
-			</div>
-
-			<div class="dropdown">
-				<button class="dropbtn">Photos</button>
-				<div class="dropdown-content">
-					<a href="../Photos/photo_album">Photo Gallery</a>
-				</div>
-			</div>
-
-
-        </nav>
-
-    </head>
-
-
-        <img src="../Pictures/NWC_logo.png" alt="NWC Logo" class="league-logo">
-
-
-
-	<body>
-		<h1>National Wiffleball Circuit</h1>
-
-
-	<hr>
-		
-		<h2>Tournament Registration</h2>
-
-
-        <section class="registration-section">
+    <section class="section-band">
+      <div class="container">
+        <div class="featured-card">
+          <div class="featured-media">
+            <img src="../Pictures/Madisonville.jpg" alt="Madisonville Wiffle Bash Flier" class="madisonville-flier">
+          </div>
+          <div class="featured-details">
+            <span class="step-badge">World Record Attempt</span>
             <h2>2026 NWC Madisonville Wiffle Bash Registration</h2>
-            <p>The NWC has partnered with Madisonville, Texas to bring the LARGEST Wiffle Ball even of the year in Texas!<br>Going for a World Record Attempt! Lets get the most teams at a tourney EVER!<br>FREE and OPEN to ALL AGES<br>November 14-15<br>Lake Madison Park - Madisonville, Texas<br></p>
-    <div class="button-forms">
-    <a href="../FORMS/madisonville_wiffle_bash_form.html" class="register-button">REGISTER NOW</a>
+            <p style="margin-bottom: 1rem;">
+              The NWC has partnered with Madisonville, Texas to bring the largest Wiffle Ball event of the year in Texas—going for a World Record attempt for the most teams at a tournament ever.
+            </p>
+            <p style="font-weight: 600; color: var(--ink); margin-bottom: 1.5rem;">
+              Free & Open to All Ages · November 14–15 · Lake Madison Park, Madisonville, Texas
+            </p>
+            <div class="featured-links">
+              <a href="../FORMS/madisonville_wiffle_bash_form.html" class="cta-btn">Register Now</a>
+              <a href="../RULES/madisonville_wiffle_bash_rules.html" class="secondary-btn">Madisonville Wiffle Bash Rules</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© 2025–2026 National Wiffleball Circuit</p>
+      <div class="footer-links">
+        <a href="../ABOUT/about.html">About</a>
+        <a href="../ABOUT/contact.html">Contact</a>
+        <a href="../SCHEDULES/calendar.html">Calendar</a>
+        <a href="../FORMS/tournament_registration.html">Register</a>
+      </div>
     </div>
-    <div class="button-forms">
-    		<a href="../RULES/madisonville_wiffle_bash_rules.html" class="register-button">Madisonville Wiffle Bash Rules</a>
-    </div>
+  </footer>
+</body>
+</html>
 
-	<img src="../Pictures/Madisonville.jpg" alt="Madisonville Flier" class="madisonville-flier">
-</section>
-		
-		
-	<hr> 
-
-		<p>&copy; 2025-2026 NWC</p>
-		
-
-	</body>
