@@ -605,3 +605,35 @@ figure {
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
 }
 
+
+.nwc-form {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.nwc-form h2 {
+  text-align: left;
+  margin: 0 0 0.75rem;
+}
+
+.form-intro,
+.field-help {
+  text-align: left !important;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin-top: 0 !important;
+}
+
+.agreement-block {
+  margin-top: 0.5rem;
+}
+
+.form-submit {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  padding: 0.85rem 1.25rem;
+}
+
