@@ -1,105 +1,162 @@
 <!DOCTYPE html>
-
 <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>National Wiffleball Circuit</title>
+  <link rel="icon" type="image/png" href="Pictures/NWC_logo.png">
+  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="index.html" class="brand-lockup">
+        <img src="Pictures/NWC_logo.png" alt="NWC Logo" class="header-logo">
+        <span>NWC</span>
+      </a>
 
-	<head>
+      <nav class="navbar" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
 
-		<meta charset="UTF-8">
-		<title>National Wiffleball Circuit</title>
-		<link rel="icon" type="image/png" href="Pictures/NWC_logo.png">
-		<link rel="stylesheet" href="styles/styles.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+        <div class="dropdown">
+          <button type="button" class="dropbtn">About</button>
+          <div class="dropdown-content">
+            <a href="ABOUT/about.html">About</a>
+            <a href="ABOUT/contact.html">Contact Info</a>
+            <a href="ABOUT/links.html">Links</a>
+          </div>
+        </div>
 
-        <nav class="navbar">
-            <a href="NWC.html" class="nav-button">HOME</a>
-            
-            <div class="dropdown">
-                <button class="dropbtn">ABOUT</button>
-                <div class="dropdown-content">
-                    <a href="ABOUT/about.html">About</a>
-                    <a href="ABOUT/contact.html">Contact Info</a>
-                    <a href="ABOUT/links.html">Links</a>
-                </div>
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Divisions</button>
+          <div class="dropdown-content">
+            <a href="DIVISIONS/tournament_divisions.html">Tournament Divisions</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Schedules</button>
+          <div class="dropdown-content">
+            <a href="SCHEDULES/calendar.html">Calendar</a>
+            <a href="SCHEDULES/tournaments.html">Tournaments</a>
+            <a href="SCHEDULES/directions.html">Directions</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Results</button>
+          <div class="dropdown-content">
+            <a href="RESULTS/standings.html">Standings</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Rules</button>
+          <div class="dropdown-content">
+            <a href="RULES/houston_open_rules.html">Houston Open Rules</a>
+            <a href="RULES/madisonville_wiffle_bash_rules.html">Madisonville Wiffle Bash Rules</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Photos</button>
+          <div class="dropdown-content">
+            <a href="Photos/photo_album">Photo Gallery</a>
+          </div>
+        </div>
+      </nav>
+
+      <a href="FORMS/tournament_registration.html" class="cta-btn">Register</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">National Wiffleball Circuit</p>
+          <h1>Competitive wiffleball. Built for the circuit.</h1>
+          <p class="hero-sub">
+            Tournaments, divisions, official rulebooks, and live standings—cleanly organized in one place.
+          </p>
+          <div class="hero-actions">
+            <a href="FORMS/tournament_registration.html" class="cta-btn">Register a Team</a>
+            <a href="#featured" class="secondary-btn">Featured Event</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="Pictures/NWC_logo.png" alt="National Wiffleball Circuit Logo" class="league-logo">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="container">
+        <div class="section-heading">
+          <h2>How NWC Runs</h2>
+          <p>Straightforward structure from first pitch to bracket play.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="info-card">
+            <span class="step-badge">01</span>
+            <h3>Set Your Lineup</h3>
+            <p>Pick your division, check roster and event details, and register your team ahead of deadlines.</p>
+          </article>
+          <article class="info-card">
+            <span class="step-badge">02</span>
+            <h3>Know the Rules</h3>
+            <p>Review tournament-specific rules for the Houston Open and Madisonville Wiffle Bash before game day.</p>
+          </article>
+          <article class="info-card">
+            <span class="step-badge">03</span>
+            <h3>Track the Circuit</h3>
+            <p>Follow schedules, standings, directions, and tournament photos across the season.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="section-band">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Featured Event</h2>
+          <p>Latest tournament flier and quick links.</p>
+        </div>
+
+        <div class="featured-card">
+          <div class="featured-media">
+            <img src="Pictures/Madisonville.jpg" alt="Madisonville Wiffle Bash Flier" class="madisonville-flier">
+          </div>
+          <div class="featured-details">
+            <span class="step-badge">Tournament Spotlight</span>
+            <h3>Madisonville Wiffle Bash</h3>
+            <p>Check full rules, schedule info, and team registration details before heading to the field.</p>
+            <div class="featured-links">
+              <a href="FORMS/tournament_registration.html" class="cta-btn">Register Now</a>
+              <a href="RULES/madisonville_wiffle_bash_rules.html" class="text-action">Read Rules →</a>
+              <a href="SCHEDULES/tournaments.html" class="text-action">All Tournaments →</a>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-			<div class="dropdown">
-				<button class="dropbtn">DIVISIONS</button>
-				<div class="dropdown-content">
-					<a href="DIVISIONS/tournament_divisions.html">Tournament Divisions</a>
-				</div>
-
-			</div>
-
-			<div class="dropdown">
-				<button class="dropbtn">SCHEDULES</button>
-				<div class="dropdown-content">
-					<a href="SCHEDULES/calendar.html">Calendar</a>
-					<a href="SCHEDULES/tournaments.html">Tournaments</a>
-					<a href="SCHEDULES/directions.html">Directions</a>
-				</div>
-			</div>
-
-
-			<div class="dropdown">
-				<button class="dropbtn">RESULTS</button>
-				<div class="dropdown-content">
-					<a href="RESULTS/standings.html">Standings</a>
-				</div>
-			</div>
-
-
-			<div class="dropdown">
-				<button class="dropbtn">REGISTER</button>
-				<div class="dropdown-content">
-					<a href="FORMS/tournament_registration.html">Tournament Registration</a>
-				</div>
-			</div>
-
-
-			<div class="dropdown">
-				<button class="dropbtn">RULES</button>
-				<div class="dropdown-content">
-					<a href="RULES/houston_open_rules.html">Houston Open Rules</a>
-					<a href="RULES/madisonville_wiffle_bash_rules.html">Madisonville Wiffle Bash Rules</a>
-				</div>
-			</div>
-
-			<div class="dropdown">
-				<button class="dropbtn">Photos</button>
-				<div class="dropdown-content">
-					<a href="Photos/photo_album">Photo Gallery</a>
-				</div>
-			</div>
-
-
-
-    	</nav>
-		
-	</head>
-
-
-
-	<img src="Pictures/NWC_logo.png" alt="NWC Logo" class="league-logo">
-
-	<body>
-		<h1>National Wiffleball Circuit</h1>
-
-
-	<hr>
-		
-		<h2>Home Page</h2>
-		
-	<img src="Pictures/Madisonville.jpg" alt="Madisonville Flier" class="madisonville-flier">
-		
-	<hr> 
-
-		<p>&copy; 2025-2026 NWC</p>
-		
-
-	</body>
-
-	
-
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© 2025–2026 National Wiffleball Circuit</p>
+      <div class="footer-links">
+        <a href="ABOUT/about.html">About</a>
+        <a href="ABOUT/contact.html">Contact</a>
+        <a href="SCHEDULES/calendar.html">Calendar</a>
+        <a href="FORMS/tournament_registration.html">Register</a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>
