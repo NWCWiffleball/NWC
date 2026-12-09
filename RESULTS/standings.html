@@ -1,122 +1,104 @@
 <!DOCTYPE html>
-
 <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Standings | National Wiffleball Circuit</title>
+  <link rel="icon" type="image/png" href="../Pictures/NWC_logo.png">
+  <link rel="stylesheet" href="../styles/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="../index.html" class="brand-lockup">
+        <img src="../Pictures/NWC_logo.png" alt="NWC Logo" class="header-logo">
+        <span>NWC</span>
+      </a>
 
-	<head>
+      <nav class="navbar" aria-label="Main Navigation">
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Tournaments</button>
+          <div class="dropdown-content">
+            <a href="../SCHEDULES/tournaments.html">Upcoming Tournaments</a>
+            <a href="../SCHEDULES/calendar.html">Calendar</a>
+            <a href="../DIVISIONS/tournament_divisions.html">Divisions</a>
+            <a href="../SCHEDULES/directions.html">Field Directions</a>
+          </div>
+        </div>
 
-		<meta charset="UTF-8">
-		<title>National Wiffleball Circuit</title>
-		<link rel="icon" type="image/png" href="../Pictures/NWC_logo.png">
-        <link rel="stylesheet" href="../styles/styles.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Rules</button>
+          <div class="dropdown-content">
+            <a href="../RULES/houston_open_rules.html">Houston Open Rules</a>
+            <a href="../RULES/madisonville_wiffle_bash_rules.html">Madisonville Wiffle Bash Rules</a>
+          </div>
+        </div>
 
-        <nav class="navbar">
-            <a href="../index.html" class="nav-button">HOME</a>
-            
-            <div class="dropdown">
-                <button class="dropbtn">ABOUT</button>
-                <div class="dropdown-content">
-                    <a href="../ABOUT/about.html">About</a>
-                    <a href="../ABOUT/contact.html">Contact Info</a>
-                    <a href="../ABOUT/links.html">Links</a>
-                </div>
-            </div>
+        <a href="../RESULTS/standings.html" class="nav-link">Standings</a>
 
-    	
+        <div class="dropdown">
+          <button type="button" class="dropbtn">Circuit</button>
+          <div class="dropdown-content">
+            <a href="../ABOUT/about.html">About NWC</a>
+            <a href="../Photos/photo_album">Photo Gallery</a>
+            <a href="../ABOUT/contact.html">Contact Info</a>
+            <a href="../ABOUT/links.html">Links</a>
+          </div>
+        </div>
+      </nav>
 
-            </div>
+      <a href="../FORMS/tournament_registration.html" class="cta-btn">Register</a>
+    </div>
+  </header>
 
-			<div class="dropdown">
-				<button class="dropbtn">DIVISIONS</button>
-				<div class="dropdown-content">
-					<a href="../DIVISIONS/tournament_divisions.html">Tournament Divisions</a>
-				</div>
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Results</p>
+        <h1>Circuit Standings</h1>
+        <p class="hero-sub">Select a tournament below to view standings and results.</p>
+      </div>
+    </section>
 
-			</div>
+    <section class="section-band">
+      <div class="container">
+        <div class="steps-grid">
+          <article class="info-card">
+            <span class="step-badge">November</span>
+            <h3>2026 Madisonville Wiffle Bash</h3>
+            <p style="margin-bottom: 1.25rem;">
+              Tournament standings and results hub for the 2026 Madisonville Wiffle Bash.
+            </p>
+            <a href="../RESULTS/2026_madisonville_wiffle_bash_standings.html" class="text-action">View Standings →</a>
+          </article>
 
+          <article class="info-card">
+            <span class="step-badge">Past Event · October</span>
+            <h3>2025 Houston Open</h3>
+            <p style="margin-bottom: 1.25rem;">
+              Final team records, managers, champions, and runner-ups from the 2025 Houston Open.
+            </p>
+            <a href="../RESULTS/2025_houston_open_standings.html" class="text-action">View Final Standings →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
 
-            			<div class="dropdown">
-				<button class="dropbtn">SCHEDULES</button>
-				<div class="dropdown-content">
-					<a href="../SCHEDULES/calendar.html">Calendar</a>
-					<a href="../SCHEDULES/tournaments.html">Tournaments</a>
-					<a href="../SCHEDULES/directions.html">Directions</a>
-				</div>
-			</div>
-
-
-
-			<div class="dropdown">
-				<button class="dropbtn">RESULTS</button>
-				<div class="dropdown-content">
-					<a href="../RESULTS/standings.html">Standings</a>
-				</div>
-			</div>
-
-
-			<div class="dropdown">
-				<button class="dropbtn">FORMS</button>
-				<div class="dropdown-content">
-					<a href="../FORMS/tournament_registration.html">Tournament Registration</a>
-				</div>
-			</div>
-
-
-			<div class="dropdown">
-				<button class="dropbtn">RULES</button>
-				<div class="dropdown-content">
-					<a href="../RULES/houston_open_rules.html">Houston Open Rules</a>
-					<a href="../RULES/madisonville_wiffle_bash_rules.html">Madisonville Wiffle Bash Rules</a>
-				</div>
-			</div>
-
-			<div class="dropdown">
-				<button class="dropbtn">Photos</button>
-				<div class="dropdown-content">
-					<a href="../Photos/photo_album">Photo Gallery</a>
-				</div>
-			</div>
-
-
-
-        </nav>
-
-    </head>
-
-
-        <img src="../Pictures/NWC_logo.png" alt="NWC Logo" class="league-logo">
-
-
-
-	<body>
-		<h1>National Wiffleball Circuit</h1>
-
-
-	<hr>
-		
-		<h2>Standings</h2>
-
-
-
-    	<h2>Tournaments</h2>
-
-            <nav class="navbar">
-             <a href="../RESULTS/2026_madisonville_wiffle_bash_standings.html"nav-button">2026 Madisonville Wiffle Bash (November)</a>
-            </nav>
-
-            <nav class="navbar">
-                <a href="../RESULTS/2025_houston_open_standings.html"nav-button">(Past Events) 2025 Houston Open (October)</a>
-            </nav>
-		
-	<hr> 
-
-		<p>&copy; 2025-2026 NWC</p>
-		
-
-	</body>
-
-	
-
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© 2025–2026 National Wiffleball Circuit</p>
+      <div class="footer-links">
+        <a href="../ABOUT/about.html">About</a>
+        <a href="../ABOUT/contact.html">Contact</a>
+        <a href="../SCHEDULES/calendar.html">Calendar</a>
+        <a href="../FORMS/tournament_registration.html">Register</a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>
+
